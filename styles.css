@@ -37,3 +37,9 @@
   .hero h1{font-size:34px}
   .section h2,.center-heading h2,.contact-section h2{font-size:33px}
 }
+
+
+/* Nuova area Adulti */
+.service-tabs{grid-template-columns:repeat(3,1fr)}
+.adult-card{max-width:1000px;min-height:0;margin:0 auto}
+.adult-card p{font-size:14px;line-height:1.8;color:#626a72;margin:0}
